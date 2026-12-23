@@ -1,0 +1,290 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+#sec1{
+    /* border: 2px solid red; */
+    min-height: 100vh;
+    width: 100%;
+    background-image: url('./Assests/bg_img_1.jpg') ;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+nav{
+    /* border: 2px solid; */
+    height: 320px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap:25%;
+    background-color: white;
+    color: black;
+    position: sticky;
+}
+nav div{
+    height: 250px;
+    width: 20%;
+}
+nav img{
+    height: 220px;
+    width: 220px;
+    padding-left: 25%;
+    padding-top: 7%;
+}
+nav div+div{
+    height: 90px;
+    width: 70%;
+    
+}
+nav ol{
+    font-size: 25px;
+    font-weight: 90;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    list-style: none;
+    gap: 28px;
+    letter-spacing: 6px;
+}
+nav li:last-child{
+    width: 15%;
+    text-align: right;
+}
+
+#s1 div:first-child{
+    height: 80px;
+    width: 80%;
+    margin-top: 7%;
+    padding-left: 5%;
+}
+#s1 h1{
+    /* border: 2px solid white; */
+    color: rgba(47, 47, 47, 0.969);
+    background-color:rgba(255, 255, 255, 0.675);
+    height: 150px;
+    font-size: 78px;
+    font-weight: 70;
+    width: 72%;
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    letter-spacing: 12px;
+    gap: 15px;
+}
+#s1 div+div{
+    height: 80px;
+    width: 85%;
+    margin-top: 7%;
+    padding-left: 5%;
+}
+#s1 h4{
+    color: rgba(47, 47, 47, 0.969);
+    background-color:rgba(255, 255, 255, 0.942);
+    height: 200px;
+    font-size: 40px;
+    font-weight: 70;
+    width: 70%;
+    padding-left: 3%;
+    display: flex;
+    justify-content: space-around ;
+    align-items: center;
+    line-height: 60px;
+    gap: 15px;
+}
+#s2{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    align-items:flex-start ;
+    background-color: rgba(255, 255, 255, 0.947);
+    gap: 20px;
+}
+#s2 h1{
+    font-size: 60px;
+    font-weight: 600;
+    padding-left: 5%;
+}
+#s2 p{
+    font-size: 30px;
+    font-weight: 300;
+    padding-left: 5%;
+    padding-right: 5%;
+    letter-spacing: 2.5px;
+    color: rgb(63, 63, 63);
+
+}
+#sec2{
+    min-height: 1200px;
+    width: 100%;
+    background-image: url('./Assests/bg_img2.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.span1 div:first-child{
+    height: 100px;
+    width: 80%;
+    margin-top: 7%;
+    padding-left: 5%;
+}
+.span1 h1{
+    /* border: 2px solid white; */
+    color: rgba(47, 47, 47, 0.969);
+    background-color:rgba(255, 255, 255, 0.675);
+    height: 250px;
+    font-size: 78px;
+    font-weight: 70;
+    width: 82%;
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    letter-spacing: 12px;
+    gap: 15px;
+}
+.span1 div+div{
+    height: 80px;
+    width: 85%;
+    margin-top: 7%;
+    padding-left: 5%;
+}
+.span1 h4{
+    color: rgba(47, 47, 47, 0.969);
+    background-color:rgba(255, 255, 255, 0.942);
+    height: 200px;
+    font-size: 40px;
+    font-weight: 70;
+    width: 70%;
+    padding-left: 3%;
+    display: flex;
+    justify-content: space-around ;
+    align-items: center;
+    line-height: 60px;
+    gap: 15px;
+}
+.span2{
+    height: 550px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    align-items:flex-start ;
+    background-color: rgba(255, 255, 255, 0.947);
+    gap: 20px;
+}
+.span2 h1{
+    font-size: 40px;
+    font-weight: 600;
+    padding-left: 5%;
+    letter-spacing: 5px;
+}
+.span2 p{
+    font-size: 30px;
+    font-weight: 300;
+    padding-left: 5%;
+    padding-right: 5%;
+    letter-spacing: 2.5px;
+    color: rgb(63, 63, 63);
+
+}
+#sec3{
+    min-height: 1200px;
+    width: 100%;
+    background-image: url('./Assests/hall_with_blue_sofa.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+#sec4{
+    min-height: 1200px;
+    width: 100%;
+    background-image: url('./Assests/garden_area.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+#garden h1{
+    height: 150px;
+    width: 32%;
+    padding-left: 7%;
+}
+#sec5{
+    min-height: 1200px;
+    width: 100%;
+    background-image: url('./Assests/wardroom.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+#sec6{
+    height: 1900px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#grid{
+    /* border: 2px solid; */
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 95%;
+    width: 85%;
+    gap: 50px;
+}
+.grid_img{
+    /* border: 2px solid red; */
+    /* width: 30%; */
+    gap: 10px;
+}
+.grid_img img{
+    height: 80%;
+    width: 100%;
+    display: block;
+}
+.grid_img p{
+    font-size: 30px;
+}
+
+footer{
+    height: 150px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+footer div:first-child{
+    height: 130px;
+    width: 20%;
+}
+footer img{
+    height: 70px;
+    width: 70px;
+    color: black;
+    background-color: rgba(255, 255, 255, 0.839);
+}
+footer img:hover {
+    background-color: white;
+}
+footer p{
+    font-size: 26px;
+}
